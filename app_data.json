@@ -1,17 +1,1 @@
-{
-  "stable": {
-    "version": "5.3.7",
-    "size": "18.9 MB",
-    "date": "2026-12-10T11:32:01Z"
-  },
-  "beta": {
-    "version": "5.3.7",
-    "size": "18.9 MB",
-    "date": "2026-12-10T11:32:56Z"
-  },
-  "killer": {
-    "version": "1.8.7",
-    "size": "4,9 MB",
-    "date": "2026-12-10T15:11:37.600Z"
-  }
-}
+{"stable":{"version": "5.3.7", "size": "18.9 MB", "date": "2026-12-10T11:32:02Z"}, "beta":{"version": "5.3.7", "size": "18.9 MB", "date": "2026-12-10T11:32:57Z"}, "killer":{"version": "1.8.7", "size": "4.9 MB", "date": "2026-12-10T11:51:51Z"}}
